@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Rhode at Douglas</title>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- INTRO -->
+  <section class="intro" id="intro">
+
+    <div class="intro-slide active black-slide">
+      <div class="intro-copy douglas-green">
+        <span>DOUGLAS</span>
+        <small data-en="PRESENTS" data-de="PRÄSENTIERT">PRESENTS</small>
+      </div>
+    </div>
+
+    <div class="intro-slide">
+      <picture>
+        <source media="(max-width: 768px)" srcset="3mobile.png">
+        <img src="3.png" alt="Rhode at Douglas">
+      </picture>
+      <div class="shade"></div>
+    </div>
+
+    <div class="intro-slide final-slide">
+      <picture>
+        <source media="(max-width: 768px)" srcset="4mobile.png">
+        <img src="4.png" alt="Rhode beauty campaign">
+      </picture>
+      <div class="shade strong"></div>
+
+      <button class="enter-screen" id="enterBtn" type="button">
+        <small data-en="ENTER" data-de="EINTRETEN">ENTER</small>
+      </button>
+    </div>
+
+  </section>
+
+  <!-- LANGUAGE SWITCH -->
+  <div class="lang-switch">
+    <button class="lang-btn active" data-lang="en">EN</button>
+    <span>·</span>
+    <button class="lang-btn" data-lang="de">DE</button>
+  </div>
+
+  <!-- MAIN SITE -->
+  <main class="site hidden" id="site">
+
+    <!-- HERO -->
+    <section class="campaign">
+      <picture>
+        <source media="(max-width: 768px)" srcset="5mobile.png">
+        <img src="5.png" alt="Rhode">
+      </picture>
+
+      <div class="campaign-text reveal">
+        <h1>Rhode</h1>
+
+        <div class="hero-meta">
+          <p>18 JULY 2026 · DOUGLAS DÜSSELDORF</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- INVITATION -->
+    <section class="invitation section">
+      <div class="container invite-layout">
+
+        <div class="invite-copy reveal">
+          <p
+            class="label"
+            data-en="OFFICIAL INVITATION"
+            data-de="OFFIZIELLE EINLADUNG">
+            OFFICIAL INVITATION
+          </p>
+
+          <p
+            class="invite-text"
+            data-en="Join us for an exclusive beauty experience celebrating the arrival of Rhode at Douglas."
+            data-de="Begleiten Sie uns zu einem exklusiven Beauty-Erlebnis anlässlich der Einführung von Rhode bei Douglas.">
+            Join us for an exclusive beauty experience celebrating
+            the arrival of Rhode at Douglas.
+          </p>
+        </div>
+
+        <div class="invite-photo reveal">
+          <picture>
+            <source media="(max-width: 768px)" srcset="productmobile.png">
+            <img src="profuct.png" alt="Rhode product">
+          </picture>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- COUNTDOWN -->
+    <section class="countdown section">
+      <div class="container reveal">
+        <p
+          class="label center"
+          data-en="EVENT BEGINS IN"
+          data-de="BEGINNT IN">
+          EVENT BEGINS IN
+        </p>
+
+        <div class="time-grid">
+          <div>
+            <strong id="days">00</strong>
+            <span data-en="Days" data-de="Tage">Days</span>
+          </div>
+
+          <div>
+            <strong id="hours">00</strong>
+            <span data-en="Hours" data-de="Stunden">Hours</span>
+          </div>
+
+          <div>
+            <strong id="minutes">00</strong>
+            <span data-en="Minutes" data-de="Minuten">Minutes</span>
+          </div>
+
+          <div>
+            <strong id="seconds">00</strong>
+            <span data-en="Seconds" data-de="Sekunden">Seconds</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DETAILS -->
+    <section class="details section">
+      <div class="container details-editorial reveal">
+
+        <div class="details-copy">
+          <p
+            class="label"
+            data-en="DETAILS"
+            data-de="DETAILS">
+            DETAILS
+          </p>
+
+          <h2
+            data-en="A private Rhode experience."
+            data-de="Ein privates Rhode-Erlebnis.">
+            A private Rhode experience.
+          </h2>
+
+          <p
+            data-en="Join us at Douglas Düsseldorf for a refined Rhode presentation — a quiet beauty experience with curated skincare moments, soft textures and a private launch atmosphere."
+            data-de="Erleben Sie Rhode bei Douglas Düsseldorf in einem exklusiven Rahmen — mit ausgewählten Skincare-Momenten, sanften Texturen und einer eleganten Launch-Atmosphäre.">
+            Join us at Douglas Düsseldorf for a refined Rhode presentation —
+            a quiet beauty experience with curated skincare moments,
+            soft textures and a private launch atmosphere.
+          </p>
+        </div>
+
+        <div class="details-table">
+
+          <div class="details-line">
+            <span data-en="Date" data-de="Datum">Date</span>
+            <strong data-en="18 July 2026" data-de="18. Juli 2026">18 July 2026</strong>
+          </div>
+
+          <div class="details-line">
+            <span data-en="Time" data-de="Uhrzeit">Time</span>
+            <strong>18:00</strong>
+          </div>
+
+          <div class="details-line">
+            <span data-en="Location" data-de="Ort">Location</span>
+            <strong>
+              <a
+                href="https://maps.google.com/?q=Douglas+Düsseldorf"
+                target="_blank"
+                rel="noopener">
+                Douglas Düsseldorf
+              </a>
+            </strong>
+          </div>
+
+          <div class="details-line">
+            <span data-en="Dress Code" data-de="Dresscode">Dress Code</span>
+            <strong data-en="Refined Neutrals" data-de="Refined Neutrals">Refined Neutrals</strong>
+          </div>
+
+          <a
+            class="calendar-link"
+            href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Rhode%20at%20Douglas&dates=20260718T160000Z/20260718T180000Z&location=Douglas%20D%C3%BCsseldorf"
+            target="_blank"
+            rel="noopener"
+            data-en="Add to Calendar"
+            data-de="Zum Kalender hinzufügen">
+            Add to Calendar
+          </a>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- PRODUCT MOMENT -->
+    <section class="product-moment">
+      <picture>
+        <source media="(max-width: 768px)" srcset="product2mobile.png">
+        <img src="product2.png" alt="Rhode products">
+      </picture>
+    </section>
+
+    <!-- RSVP -->
+    <section class="rsvp section">
+      <div class="container rsvp-layout reveal">
+
+        <div class="rsvp-copy">
+          <p class="label">RSVP</p>
+
+          <h2
+            data-en="Confirm your attendance"
+            data-de="Teilnahme bestätigen">
+            Confirm your attendance
+          </h2>
+
+          <p
+            data-en="Please respond by 10 July 2026."
+            data-de="Bitte antworten Sie bis zum 10. Juli 2026.">
+            Please respond by 10 July 2026.
+          </p>
+        </div>
+
+        <form id="rsvpForm" class="rsvp-form">
+          <div class="choice">
+            <label>
+              <input type="radio" name="response" value="accept" checked>
+              <span data-en="I'll attend" data-de="Ich nehme teil">I'll attend</span>
+            </label>
+
+            <label>
+              <input type="radio" name="response" value="decline">
+              <span data-en="Unable to attend" data-de="Leider verhindert">Unable to attend</span>
+            </label>
+          </div>
+
+          <input
+            type="text"
+            name="name"
+            placeholder="Full name"
+            data-placeholder-en="Full name"
+            data-placeholder-de="Vollständiger Name"
+            required>
+
+          <input
+            type="email"
+            name="email"
+            placeholder="Email address"
+            data-placeholder-en="Email address"
+            data-placeholder-de="E-Mail-Adresse"
+            required>
+
+          <input
+            type="number"
+            name="guests"
+            placeholder="Guests"
+            data-placeholder-en="Guests"
+            data-placeholder-de="Begleitpersonen"
+            min="1"
+            max="3">
+
+          <button
+            type="submit"
+            data-en="Send RSVP"
+            data-de="Antwort senden">
+            Send RSVP
+          </button>
+
+          <p class="form-message" id="formMessage"></p>
+        </form>
+
+      </div>
+    </section>
+    <footer class="footer">
+  <p>
+    Created by
+    <a href="https://digitalinvitee.github.io/digitalinvite-website/" target="_blank">
+      INVITÉ
+    </a>
+  </p>
+</footer>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
